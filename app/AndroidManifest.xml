@@ -4,5 +4,5 @@
     android:versionCode="1"
     android:versionName="1.0">
     <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
-    <application android:label="Pixel Dock Widget" android:description="@string/description" android:hasCode="true" />
+    <application android:icon="@mipmap/ic_launcher" android:label="Pixel Dock Widget" android:description="@string/description" android:hasCode="true" />
 </manifest>
